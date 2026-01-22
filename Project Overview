@@ -1,0 +1,12 @@
+ Project Description:
+
+This capstone project involved the end-to-end configuration and management of an IT Service Management (ITSM) portal using ServiceNow's Personal Developer Instance (PDI). The project focused on the role of a ServiceNow Administrator and included core administrative functionalities such as user-role management, form customization, task automation, service catalog design, virtual agent setup, and analytics dashboard creation.
+Key administrative modules implemented in this project:
+Experience, Navigation & Access: Customized the user interface, created role-based access controls (ACLs), and tailored navigation for different user roles.
+List & Filter Configuration: Designed custom list layouts and reusable filters for Incident and Change task records.
+Form Customization: Used Form Designer to add new fields, UI policies, and logic for dynamic field behavior based on user input.
+Task Management Module: Managed Incident and Change tasks with workflows, assignment rules, and SLA tracking.
+Platform Analytics: Developed reports and dashboards for incident trends, SLA compliance, and task distribution using Performance Analytics.
+Service Catalog & Record Producers: Created catalog items (e.g., "Laptop Request") and record producers with dynamic variables and automated approval flows using Flow Designer.
+Virtual Agent Setup: Designed conversation flows to handle user queries and automate simple service requests using Virtual Agent Designer.
+User, Group, and Role Management: Created users, groups (e.g., Developer, Analyst), and assigned appropriate roles 
